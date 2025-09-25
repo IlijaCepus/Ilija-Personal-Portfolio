@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8"/>
+    <title>Ilija Personal Portfolio</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+     <style>
+    table {
+        width: 100%;
+       overflow-x: auto; 
+      -webkit-overflow-scrolling: touch;
+      border-collapse: collapse;
+      margin: 20px auto;
+      font-family: Arial, sans-serif;
+      font-size: 16px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+    }
+    th {
+      background-color: #4c5baf;
+      color: white;
+      font-weight: bold;
+    }
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+    tr:nth-child(odd) {
+      background-color: #ffffff;
+    }
+    tr:hover {
+      background-color: #f1f1f1;
+    }
+
+    .icon-links {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 50px;
+    }
+
+    .icon-links a {
+      font-size: 30px;
+      color: #f9f9f9;
+      transition: color 0.3s ease, transform 0.2s ease;
+    }
+
+    .icon-links a:hover {
+      color: #0077ff;
+      transform: scale(1.2);
+    }
+  </style>
+  </style>
+</head>
+<body>
+   <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+<div id="fullscreenMenu" class="fullscreen-menu">
+  <div class="menu-content">
+    <div class="dropdown">
+      <p class="dropdown-btn">Swim Websites ▾</p>
+      <div class="dropdown-links">
+        <a href="https://www.swimrankings.net/index.php?page=athleteDetail&athleteId=4774154" target="_blank">Swim Rankings</a>
+        <a href="https://www.swimcloud.com/swimmer/3062721/" target="_blank">Swim Cloud</a>
+        <a href="https://swimstats.net/" target="_blank">Swim Stats</a>
+        <a href="https://www.swimming.ca/" target="_blank">Swim Canada</a>
+        <a href="https://swimbc.ca/" target="_blank">Swim BC</a>
+        </div>
+        <p class="dropdown-btn2">Time Standards ▾</p>
+      <div class="dropdown-links2">
+        <a href="https://www.swimming.ca/wp-content/uploads/2025/09/2026-2028-Swimming-Canada-standards-EN-09.10.2025.pdf" target="_blank">Swim Canada 2026-2028 Time Standards</a>
+        <a href="https://swimbc.ca/wp-content/uploads/2024-07-09-2024-25-Divisional-Time-Standards-Island-Coastal-Vancouver.pdf" target="_blank">Swim BC 2024-2025 Divisonal Time Standards</a>
+        <a hreh="https://swimbc.ca/wp-content/uploads/2024-07-09-2024-25-BC-Championships-Time-Standards-1.pdf" target="_blank">Swim BC 2024-2025 Provincial Championship Time Standards</a>
+        <a href="https://www.swimming.ca/wp-content/uploads/2024/12/On-Track-Times-2025.pdf" target="_blank">Swim Canada On Track Times 2025</a>
+    </div>
+        <a href="#about">About</a>
+        <a href="#main">Main</a>
+        <a href="#swiminfo">Swim Stats</a>
+        <a href="#endinfo">Conclusion</a>
+          <div class="icon-links">
+    <a href="https://www.tiktok.com/@ilijacepus?_t=ZS-8zyG5MCjMzQ&_r=1" target="_blank"><i class="fab fa-tiktok"></i></a>
+    <a href="https://www.instagram.com/ilijacepus?igsh=YXFpM2hqdWd1ZGRh&utm_source=qr" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="mailto:ilijacepus@gmail.com"><i class="fas fa-envelope"></i></a>
+    <a href="https://threads.com/ilijacepus" target="_blank"><i class="fab fa-threads"></i></a>
+    </div>
+    </div>
+  </div>
+</div>
+
+
+    <header class="header" id="header">
+        <h1>My Personal Portfolio</h1>
+    </header>
+
+    <div class="about" id="about">
+        <h2>About Me</h2>
+        <p>
+            Hi, thanks for checking out my page! I’m Ilija, a Canadian comepetative swimmer. I have been swimming since the age of 6 with the Kelowna Aquajets. I strive to do well in school, swimming and life. Currently, I am in grade 11 and my goal is to swim varsity or at one of the High Performance Centres in Canada.
+            <a  class="abtcite"href="https://www.vecteezy.com/free-photos/wave">Wave Stock photos by Vecteezy</a>
+        </p>
+    </div>
+    
+        <div class="main" id="main">
+        <h2>Main Information</h2>
+        <p>Within the sport of swimming, I am primarily a backstroke/freestyle swimmer. I have been to Swim BC Provincial Championships 7 times, Westerns before it was removed,
+           and nationals 2 times. My most prestigious race is the 200 backstroke, which I qualify for Provincials, Open, and Nationals (short course champs) in.
+            I swim with the A1Sr group in my club and consistently take part in provincial relays where we perform as a team. For schooling, 
+            I hope to go down the path of sciences/engineering or medical school. 
+        </p>
+        <a class="maincite" href="https://www.vecteezy.com/free-photos/wave">Photo from Freepik</a>
+    </div>
+
+    <div class="swiminfo" id="swiminfo">
+      <div class="table-container">
+      <h2>Swim Stats</h2>
+        <table>
+    <tr>
+      <th>Event</th>
+      <th>SC meters</th>
+      <th>LC meters</th>
+      <th>SC yards</th>
+      <th>Relay Split (if possible)</th>
+    </tr>
+    
+    <tr>
+        <td>50 Free</td>
+        <td>24.79</td>
+        <td>25.22</td>
+        <td>───────</td>
+        <td>24.90(SC) / 25.00(LC)</td>
+    </tr>
+    <tr>
+        <td>100 Free</td>
+        <td>54.90</td>
+        <td>55.39</td>
+        <td>───────</td>
+        <td>53.35(SC) / 54.60 (LC)</td>
+    </tr>
+    <tr>
+        <td>200 Free</td>
+        <td>1:59.06</td>
+        <td>2:02,37</td>
+        <td>───────</td>
+        <td>2:02.27(SC) / 1:59.62(LC)</td>
+    </tr>
+    <tr>
+        <td>400 Free</td>
+        <td>4:14.54</td>
+        <td>4:21.81</td>
+        <td>───────</td>
+        <td>───────</td>
+    </tr>
+    <tr>
+        <td>800 Free</td>
+        <td>8:57.80</td>
+        <td>9:09.62</td>
+        <td>───────</td>
+        <td>───────</td>
+    </tr>
+    <tr>
+        <td>1500 Free</td>
+        <td>17:17.59</td>
+        <td>18:02.49</td>
+        <td>───────</td>
+        <td>───────</td>
+    </tr>
+    <tr>
+        <td>50 Back</td>
+        <td>27.89</td>
+        <td>28.98</td>
+        <td>───────</td>
+        <td>───────</td>
+    </tr>
+    <tr>
+        <td>100 Back</td>
+        <td>58.28</td>
+        <td>1:01.50</td>
+        <td>───────</td>
+        <td>───────</td>
+    </tr>
+    <tr>
+        <td>200 Back</td>
+        <td>2:04.36</td>
+        <td>2:12.48</td>
+        <td>───────</td>
+        <td>───────</td>
+    </tr>
+    <tr>
+        <td>50 Breast</td>
+        <td>31.70</td>
+        <td>33.27</td>
+        <td>───────</td>
+        <td>31.40(SC)</td>
+    </tr>
+    <tr>
+        <td>100 Breast</td>
+        <td>1:10.88</td>
+        <td>1:20.36</td>
+        <td>───────</td>
+        <td>───────</td>
+    </tr>
+    <tr>
+        <td>200 Breast</td>
+        <td>2:33.29</td>
+        <td>2:47.64</td>
+        <td>───────</td>
+        <td>───────</td>
+    </tr>
+    <tr>
+        <td>50 Fly</td>
+        <td>27.20</td>
+        <td>29.08</td>
+        <td>───────</td>
+        <td>27.95(SC)</td>
+    </tr>
+    <tr>
+        <td>100 Fly</td>
+        <td>1:03.64</td>
+        <td>1:05.90</td>
+        <td>───────</td>
+        <td>1:16.96(LC)</td>
+    </tr>
+    <tr>
+        <td>200 Fly</td>
+        <td>2:20.96</td>
+        <td>2:48.49</td>
+        <td>───────</td>
+        <td>───────</td>
+    </tr>
+    <tr>
+        <td>100 IM</td>
+        <td>1:05.90</td>
+        <td>───────</td>
+        <td>───────</td>
+        <td>───────</td>
+    </tr>
+    <tr>
+        <td>200IM</td>
+        <td>2:15.99</td>
+        <td>2:18.26</td>
+        <td>───────</td>
+        <td>───────</td>
+    </tr>
+    <tr>
+        <td>400IM</td>
+        <td>4:53.65</td>
+        <td>4:53.21</td>
+        <td>───────</td>
+        <td>───────</td>
+    </tr>
+  </table>
+  <p>Last updated: September 18th, 2025</p>
+    </div>
+        <a class="swimcite" href="https://www.rawpixel.com/image/5927097/photo-image-public-domain-person-water">Photo from Raxpixel</a>
+   </div>
+   <div class="photos" id="photos">
+  <h2>My Photos</h2>
+  <p>Here are some of the photos taken of me in the past couple of years. In some photos I am competeing open water, and others are at national meets.</p>
+  
+  <div class="simple-slider">
+    <div class="slider-container">
+      <img src="images/test.png" alt="Photo 1" class="active">
+      <img src="images/2.png" alt="Photo 2">
+      <img src="images/3.png" alt="Photo 3">
+      <img src="images/4.png" alt="Photo 4">
+      <img src="images/5.png" alt="Photo 5">
+      <img src="images/6.png" alt="Photo 6">
+      <img src="images/7.png" alt="Photo 7">
+      <img src="images/8.png" alt="Photo 8">
+      <img src="images/9.png" alt="Photo 9">
+    </div>
+    
+    <div class="slider-controls">
+      <button class="prev-btn">‹</button>
+      <span class="slide-counter">1 / 9</span>
+      <button class="next-btn">›</button>
+    </div>
+    
+    <div class="slider-dots">
+    </div>
+  </div>
+
+  <a class="photocite" href="https://www.thepassportkids.com/best-okanagan-beaches/">Photo from Passportkids</a>
+</div>
+
+
+    <div class="endinfo" id="endinfo">
+        <p>Thanks for checking my page out! Be sure to check the menu for links to swim websites and my socials!</p>
+          <a class="endcite" href="https://www.swimming.ca/brand/">Photo from Swim Canada</a>
+    </div>
+
+
+    <script src="main.js"></script>
+</body>
+</html>
